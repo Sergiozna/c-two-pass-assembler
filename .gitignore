@@ -1,0 +1,21 @@
+# Build artifacts
+assembler
+*.o
+*.out
+
+# Test output files
+*.ob
+*.ext
+*.ent
+*.am
+
+# Temporary / cache files
+*.log
+*.tmp
+*.swp
+*.bak
+
+# IDE / editor files
+.vscode/
+.DS_Store
+.idea/
